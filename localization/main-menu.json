@@ -1,0 +1,199 @@
+{
+  "scope": "Initial partial display translation only",
+  "files": [
+    {
+      "path": "中兴家族工具箱.bat",
+      "sha256": "b12cf0cde387d9e90268d283c78dea5be643ddb5d84a452564d3b32e72c6747a",
+      "encoding": "gb18030",
+      "edits": [
+        {
+          "line": 1,
+          "original_line_sha256": "6ce1f22ce0ea71d1f05aed9b924629b551dcc1c7ca86803e6e5ba7eb258fcbb3",
+          "replacement": "::Example main script. Follow its startup sequence when starting a script."
+        },
+        {
+          "line": 3,
+          "original_line_sha256": "03801ccca412a55da6f329e30e216b098966ad1971550294935052b10903d5e3",
+          "replacement": "::General preparation. Do not modify."
+        },
+        {
+          "line": 7,
+          "original_line_sha256": "f0638768ca5aaf15962f09a409f5936ef5a19b5402755e507b2f6c662940aa7e",
+          "replacement": "if exist bin (cd bin) else (ECHO.bin not found. Check that the toolbox was fully extracted and the script is in the correct location. & goto FATAL)"
+        },
+        {
+          "line": 9,
+          "original_line_sha256": "a5e42f6a8741547df39545b8b12c19a11a1c62ff890de1180ecddf280228fc8e",
+          "replacement": "::Load configuration files. Additional custom configuration files can be added below."
+        },
+        {
+          "line": 10,
+          "original_line_sha256": "a8ce36bf00b82c1909e425291f6cd9e6e6b138d4736ea4159cccb213f318de8e",
+          "replacement": "if exist conf\\fixed.bat (call conf\\fixed) else (ECHO.conf\\fixed.bat not found. & goto FATAL)"
+        },
+        {
+          "line": 14,
+          "original_line_sha256": "13151d645abc1497b74dfce8e18cb4f31de822a759ab84d705ed1d38388f67f7",
+          "replacement": "::Load theme. Do not modify."
+        },
+        {
+          "line": 19,
+          "original_line_sha256": "3695b1e6a645ed2a9ca1beae0873397d6a09f67e95191f8e5d461bb1aaa31bc4",
+          "replacement": "::Set window size. Adjust as needed."
+        },
+        {
+          "line": 20,
+          "original_line_sha256": "5f460e5da02c6e97fb7e22251c27b07c48835341b2e28682f8417011b54659f6",
+          "replacement": "TITLE Starting toolbox..."
+        },
+        {
+          "line": 23,
+          "original_line_sha256": "4c27d85040d28c2097ecfaa476e6bda026ae7bee36a671803d4051ae1787a5b5",
+          "replacement": "::Check and obtain administrator privileges. This may be removed for tools that do not need admin privileges."
+        },
+        {
+          "line": 24,
+          "original_line_sha256": "e21e4d3f6dcd5b367f38d78274e0ceaa54c743c94dcb0fa38133e15efebd6b8d",
+          "replacement": "if not exist tool\\Win\\gap.exe ECHO.gap.exe not found. Check that the toolbox was fully extracted and the script is in the correct location. & goto FATAL"
+        },
+        {
+          "line": 27,
+          "original_line_sha256": "f8f7fb2c35112c569884ba77fc411b67b463e4016c6c868017d93cafb09d55ed",
+          "replacement": "::Startup preparation and checks. Do not modify."
+        },
+        {
+          "line": 31,
+          "original_line_sha256": "358d59de105be2c8c6ea61e3a321386a3b5d015ec1002cc6d62d3df935b0c9f8",
+          "replacement": "::Startup complete. Write your script below."
+        },
+        {
+          "line": 32,
+          "original_line_sha256": "1d3b1ee6f84ac25b188c2906b81454b54b2e2739a40adb2facb8a866801fcddb",
+          "replacement": "TITLE [No device selected] ZTE Family Toolbox %prog_ver% by 酷安@某贼 [Free forever; not for sale]"
+        },
+        {
+          "line": 41,
+          "original_line_sha256": "ee8cace515626ec61e40eabcd7565c89531d44fffe6ebc21f046ea99b457279c",
+          "replacement": "TITLE [%model%] ZTE Family Toolbox %prog_ver% by 酷安@某贼 [Free forever; not for sale]"
+        },
+        {
+          "line": 46,
+          "original_line_sha256": "93a10c63c5cd99fcfdd84399ed161e24e411bf6d0b65874319a80749bd47567f",
+          "replacement": "ECHO.ZTE Family Toolbox %prog_ver% by 酷安@某贼"
+        },
+        {
+          "line": 47,
+          "original_line_sha256": "16b84b7f4a95e9a0e106f1bcfc8c85c9a72073338ead31e8c4cb6f5b733b34ee",
+          "replacement": "ECHO.Free forever; not for sale"
+        },
+        {
+          "line": 52,
+          "original_line_sha256": "dbe0f4bd287d1f6679e6ef441b698c268a2d2245450758d96cd4281eb423e127",
+          "replacement": "ECHOC {%c_we%}If the device model is wrong, use \"Select device model\" first.{%c_i%}{\\n}"
+        },
+        {
+          "line": 55,
+          "original_line_sha256": "a03cb140500d353779df82ea44664f39522742af07edda37ae38014df089362e",
+          "replacement": "ECHO.^< WARNING: Unlock the bootloader before flashing unofficial firmware (including root), or the device may be bricked! ^>"
+        },
+        {
+          "line": 57,
+          "original_line_sha256": "a7a230109ba1760e515f6340e6c1c736e85a4e04cc3bc1fecdd33f5400d4055b",
+          "replacement": "ECHO.0.Unlock bootloader      000.Relock bootloader (not recommended)"
+        },
+        {
+          "line": 58,
+          "original_line_sha256": "cd246e7b2ab024a1789c8fc5529ae185225df5ac45ae1e4d29fbee9e488e40ed",
+          "replacement": "ECHO.1.Obtain root            111.Recover from root-related boot failure"
+        },
+        {
+          "line": 59,
+          "original_line_sha256": "ea5832c68757d46b3d748a46a0349f95c0d0fe9bb9480eeb377812ff9ff68c40",
+          "replacement": "ECHO.2.Flash complete firmware via EDL (9008)"
+        },
+        {
+          "line": 60,
+          "original_line_sha256": "4fed4673c218a5fd038bb511e3923c64f1bd835590361010161509355f6d75be",
+          "replacement": "ECHO.3.Flash recovery (TWRP)"
+        },
+        {
+          "line": 61,
+          "original_line_sha256": "3ea8b4493afbf5324417143de05048bb718284eff224ae7653ba388bb0230e6a",
+          "replacement": "ECHO.4.Back up all partitions (full storage backup)"
+        },
+        {
+          "line": 62,
+          "original_line_sha256": "828a479d19ca9a6eae26ae58d4b1c9dd998126351aa6d702d034416a5bf86703",
+          "replacement": "ECHO.5.Bootloader-unlock-free method"
+        },
+        {
+          "line": 66,
+          "original_line_sha256": "e65fc11a0217b0dd0d5466400b7dc38a57c1d27e4a488c23b2a722cc0d178339",
+          "replacement": "ECHO.14.ADB screen mirroring"
+        },
+        {
+          "line": 67,
+          "original_line_sha256": "aae1c5488416d09b95c5ee633e984971a86758367dc65c144c028e8a92dee0e3",
+          "replacement": "ECHO.12.Flash selected partition    13.Read back selected partition"
+        },
+        {
+          "line": 69,
+          "original_line_sha256": "ebbddd59e7c9531b346b157be5891c11ef1822b87cd9a42f0e47343e665adac5",
+          "replacement": "ECHO.16.View or set slot             17.Back up or restore QCN"
+        },
+        {
+          "line": 71,
+          "original_line_sha256": "b751380de8bb24580d526bdd617766adeffa532059c6abe0e8bcb1c0992a8713",
+          "replacement": "ECHO.20.Clear FRP partition          21.Change customization"
+        },
+        {
+          "line": 73,
+          "original_line_sha256": "77f00146c66a37ee22594c8aa59638c291c8c967f9f88adedd49d51964ea6bf0",
+          "replacement": "ECHO.A.Open backup folder"
+        },
+        {
+          "line": 74,
+          "original_line_sha256": "25935448e2d82f276855be781ab0257da68ed4ed4b0db4e085b482b36beab16a",
+          "replacement": "ECHO.B.Select device model"
+        },
+        {
+          "line": 75,
+          "original_line_sha256": "f5563f21ccdfb2748f4891a64a3c93d6d7e7fce215b9df3328369aeb399f1527",
+          "replacement": "ECHO.C.Check for updates (password: ebxn)"
+        },
+        {
+          "line": 76,
+          "original_line_sha256": "f3db586a934f31b26bf58fe071a1686eb54c796cb8d7b1704499af44524c13ac",
+          "replacement": "ECHO.D.Change theme"
+        },
+        {
+          "line": 78,
+          "original_line_sha256": "dd1574a3a335615cdb3f71b04e3dadc1180e5c190801beb846378b9d79e5d395",
+          "replacement": "ECHO.E.ZTE / nubia / RedMagic discussion and feedback group"
+        },
+        {
+          "line": 79,
+          "original_line_sha256": "c2c2e2867114ab610b5cea98f48fb51f28c4a0606a95012571c1c0ae6d5104ef",
+          "replacement": "ECHO.F.Firefly flashing resources (EDL packages, TWRP, etc.)"
+        },
+        {
+          "line": 80,
+          "original_line_sha256": "77fc41dd556e1e5ba883062550395d47ab87b05b66f9fdb81e89683a8ad0a751",
+          "replacement": "ECHO.G.About BFF"
+        }
+      ]
+    },
+    {
+      "path": "bin/conf/fixed.bat",
+      "sha256": "f8bd2735dade8263e35f216e7796cfc4de25d02b867e15e88cad437cd455d871",
+      "encoding": "gb18030",
+      "edits": [
+        {
+          "line": 2,
+          "original_line_sha256": "12117e6fad2263edc42d0b3f1dabc9a744ffa2b40897f56906a2603d8950cfe3",
+          "replacement": "set prog_ver=Test-2026121801"
+        }
+      ]
+    }
+  ]
+}
