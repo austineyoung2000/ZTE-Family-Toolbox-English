@@ -1,0 +1,33 @@
+[Entering 9008 / EDL]
+If the phone can shut down normally: disconnect USB, power off, hold Volume Up and Volume Down together, connect the computer and continue holding until Device Manager lists Qualcomm HS-USB QDLoader 9008 under Ports.
+If the phone cannot shut down normally (for example, it is stuck on the first screen): connect the computer, hold Power, and as the screen goes black during restart hold Volume Up and Volume Down until Device Manager lists Qualcomm HS-USB QDLoader 9008.
+From Fastboot using buttons: connect the computer, press Power once, immediately hold both volume buttons and continue holding until Device Manager lists Qualcomm HS-USB QDLoader 9008.
+(Note: some tablets have two ports; the port on the long edge may be required to enter 9008.)
+From the Fastboot menu: press Volume Down to change the menu option. If an "edload"-related option appears, press Power to confirm. This option exists only in customized Fastboot on nubia and RedMagic.
+Using ADB: while booted or in TWRP, connect the computer, enable USB debugging, enter adb reboot edl in the toolbox command line, and press Enter.
+From FTM: enter FTM, connect the computer and run adb reboot edl in the toolbox command line.
+Using an EDL cable: connect the computer with the phone powered off, or connect in any state and hold Power, until Device Manager lists Qualcomm HS-USB QDLoader 9008. This method may not work.
+The original guide also mentions opening the device and shorting model-specific test points. Do not attempt hardware disassembly without the correct technical documentation and qualifications.
+After entering 9008, the phone screen is entirely black. Any display or light indicates it has not entered 9008.
+
+[Entering Fastboot]
+Using ADB: while booted or in TWRP, connect the computer, enable USB debugging, enter adb reboot bootloader in the toolbox command line and press Enter.
+From FTM: enter FTM, connect the computer, enter adb reboot bootloader in the toolbox command line and press Enter.
+Using buttons: hold Power and Volume Down, or hold Power and both volume buttons while disconnected from the computer. This may not work on some models.
+
+[Entering FastbootD]
+Using ADB: while booted or in TWRP, connect the computer, enable USB debugging, enter adb reboot fastboot in the toolbox command line and press Enter.
+From FTM: enter FTM, connect the computer, enter adb reboot fastboot in the toolbox command line and press Enter.
+From Fastboot: connect the computer, enter fastboot reboot fastboot in the toolbox command line and press Enter.
+Note: FastbootD belongs to Recovery mode.
+
+[Entering Recovery]
+Using ADB: while booted, connect the computer, enable USB debugging, enter adb reboot recovery in the toolbox command line and press Enter.
+From FTM: enter FTM, connect the computer, enter adb reboot recovery in the toolbox command line and press Enter.
+Using buttons: hold Power and Volume Up.
+
+[Entering FTM]
+Using buttons: hold Power and Volume Down (some models may enter Fastboot).
+
+[Forced reboot]
+Hold the Power button.
