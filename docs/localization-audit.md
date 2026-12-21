@@ -2,39 +2,34 @@
 
 Source: `中兴家族工具箱-测试版-2026121801.7z`  
 Archive SHA-256: `987f7c3b1dd1c7356c4817d1f15e51c1d95e3bc2d4b28d4750e871b4ae9c7180`  
-Size: 49,289,843 bytes, 248 regular files after extraction.
+Archive size: 49,289,843 bytes; 248 regular files.
 
-## Findings
+## Static verification — passed
 
-- 52 decoded text files contain Chinese characters, on 2,982 lines. This count includes comments, labels, structured device data, credit names and configuration text, not just individual UI strings.
-- The main launcher and most toolbox batches use the GB18030/Windows code page 936-compatible encoding with CRLF newlines.
-- Other text resources use UTF-8. File encodings must be retained individually.
-- The toolbox includes five JPG images and multiple compiled Windows utilities with their own language resources; these are not localized by a batch-text-only pass.
-- Device-specific loaders, partition XML, firmware, boot-chain files and Android utilities are separate from display strings and must remain byte-for-byte unchanged.
-- The launcher uses an administrator-elevation helper and delegates operations to additional scripts and executables. The archive is not trusted merely because extraction and static checks succeeded.
-- The original archive's no-resale notice is explicit. A general full-toolbox redistribution/modification license was not found in the inspected files.
+| Check | Result |
+|---|---:|
+| Source inventory and SHA-256 checks | 248/248 files |
+| Output inventory and SHA-256 checks | 248/248 files |
+| Files localized | 51 |
+| Other files byte-identical | 197 |
+| Line-level edits | 2,189 |
+| Whole-document replacements | 7 |
+| Bundled executables, drivers, images, partition XML, loaders, APKs or firmware run or modified | 0 |
 
-## Work completed
+All edited batch lines preserve original encoding and line endings. Changes are limited to reviewed console and log text, presentation-only values and generated human-readable prompts. The patcher checks shell metacharacter and expansion-placeholder sequences, and preserves whitespace/token count in log calls. Each device/region CSV retains its non-display fields, identifiers and column counts. All bytes outside cataloged spans remain intact. An additional scan found no remaining Han characters in the recognized console/log display spans.
 
-- Original archive located, extracted with path checks, and inspected without launching bundled executables.
-- Attribution inventory and primary menu reference written.
-- Initial display-only translation overlay prepared; it refuses unrecognized original file versions and copies to a new directory rather than editing the source.
-- Original package is not redistributed in GitHub.
+The original and English output inventories were verified against exact expected hashes. Source files were never overwritten. The source archive was inspected without executing any software.
 
-## Remaining work before a full release
+## Scope and limitations
 
-1. Finish reviewing and translating every menu, prompt, warning, dialog, log and document. Preserve the original personal names and copyright text.
-2. Carefully distinguish user-visible strings from strings consumed by batch commands or by helper tools. Do not translate paths, identifiers, partition labels, tool arguments, or machine-readable values unless proven to be presentation-only.
-3. Review image resources and compiled utility language settings. Do not patch signed binaries, device programmers or images blindly.
-4. Review missing license/credit data for every bundled dependency and ensure permission for the intended use.
-5. Independently review translation accuracy; run launcher tests in a disposable Windows virtual machine with no connected phone, USB passthrough, or firmware-target access.
-6. Verify warning text and destructive-operation confirmation gates remain intact, test navigation using non-destructive stubs, and compare operation logic and all binary hashes.
-7. Only after validation and authorization, package a completed English release for the appropriate Windows system. The current state is not a release and is not suitable for a live device recovery.
+- The script interface is localized; comments, original path names, internal identifiers, device codes, partition names and command arguments are not translated. A pre-existing backup-folder helper line contains Chinese text where CMD expects a command; it is deliberately not repaired in this UI-only project.
+- Five JPG illustrated guides and the compiled third-party utilities' language resources are unchanged. These are not a fully English rendering of those assets. Do not replace technical screenshots or alter compiled helpers without further review.
+- The text mode guide preserves the mode instructions; the hardware-disassembly/test-point passage is summarized conservatively rather than translated into disassembly instructions.
+- Translation accuracy has not undergone an independent bilingual review. Console wrapping and rendering at different screen widths remain to be tested.
+- The archive's no-resale notice is explicit. No general full-bundle modification/redistribution license was located. The repository contains the localization overlay only and preserves named attribution. Unknown binary provenance and individual license compliance remain to be reviewed.
 
-## Initial overlay verification
+## Runtime validation still outstanding
 
-- The offline helper produced a new copy successfully from the pinned original archive.
-- All 248 regular files were present in the output; 246 were byte-identical.
-- Exactly 36 cataloged text lines changed across the main launcher and the display version configuration. Original line counts and CRLF line endings were preserved.
-- No executables, APKs, XML, device loaders, partition images, or drivers were altered or run.
-- This verifies the static copy/patch mechanism, not the toolbox's runtime safety or the accuracy of all translations.
+The source includes native executables and administrator elevation; its static checks do not establish that it is trusted software. Run initial navigation, confirmations, error paths, and display tests in an isolated disposable Windows VM, with USB passthrough and device access disabled. Compare operation logic using non-destructive test stubs, and review each supported device/firmware combination before any real operation. Never treat this audit as successful live flashing, bootloader unlock/relock, or recovery testing.
+
+The original author marks certain legacy EDL operations unmaintained. Localization does not change that limitation. No runtime or device test has been performed.

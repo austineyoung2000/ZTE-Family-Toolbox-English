@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "source_archive_sha256": "987f7c3b1dd1c7356c4817d1f15e51c1d95e3bc2d4b28d4750e871b4ae9c7180",
+  "parts": [
+    "catalog/part-01.json",
+    "catalog/part-02.json",
+    "catalog/part-03.json",
+    "catalog/part-04.json",
+    "catalog/part-05.json"
+  ],
+  "file_count": 51
+}

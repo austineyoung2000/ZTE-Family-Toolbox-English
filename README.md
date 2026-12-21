@@ -1,26 +1,40 @@
 # ZTE Family Toolbox — English localization
 
-Private, unfinished English localization of **中兴家族工具箱 (ZTE Family Toolbox)**, test version **2026121801**.
+Private, display-text localization of **中兴家族工具箱 (ZTE Family Toolbox)**, test version **2026121801**.
 
 **Original creator:** Coolapk@某贼 (Mouzei), XDA@SYXZ.  
 **Original notice:** Free forever, not for sale.  
-All original development credit belongs to the respective authors. This repository claims no ownership or original-tool development credit.
+All development credit belongs to the original authors and respective third-party contributors. No original-tool authorship or localization credit is claimed here.
 
-## Status
+## English coverage
 
-- [Credits and third-party notices](CREDITS.md)
-- [English primary menu reference](docs/main-menu.md)
-- [Localization audit and verification](docs/localization-audit.md)
-- [Offline localization helper](localization/README.md)
+- Startup, main menu, submenus, confirmation prompts, warnings and status messages.
+- Flashing, partition, backup, recovery, device detection, slot, image and diagnostic messages.
+- Model and region display labels, tools' text documentation, device-resource provenance notes.
+- 51 translated files, including 2,189 line-level edits and seven document replacements.
+- All 248 original files are accounted for; the other 197 files remain byte-identical.
 
-This is a documentation and translation-overlay repository, not a complete translated toolbox or a distributable flashing package. The original archive is not included. The first translation overlay localizes the main menu and startup text only. More screens, error messages, device labels, help documents and images require review.
+The toolbox is **Windows-only**. Original filenames and internal paths, flashing commands, tool arguments, model identifiers, partition identifiers, drivers, binaries, and device programmer files are preserved. Compiled third-party utilities and five original illustrated guides remain untouched; their embedded Chinese language content has not been fully localized.
 
-The underlying toolbox is Windows-only. It uses Windows batch files and native executable helpers. The localization helper is a build-time tool and is not required by the toolbox.
+## Build an English copy offline
 
-## Safety
+This repository contains the entire reviewed translation overlay, not a redistributed copy of the original toolbox binaries. Obtain the exact original test archive from its author, extract it, and install Python 3.10+.
 
-Do **not** use this unfinished localization to flash, unlock, relock, erase or modify a device. No flashing command, device programmer, XML, partition image, executable, or driver is changed or executed by the localization helper. Windows runtime testing and independent review for device-specific operations are still outstanding.
+From this repository folder:
 
-Select the exact model and compatible firmware before using any original flashing utility. This revision contains a legacy EDL-flashing option that the author marks as unmaintained for some devices. The presence of a device code in the archive is not a guarantee of compatibility with a particular firmware build.
+```powershell
+python localization/apply.py "C:\\path\\to\\original-toolbox" "C:\\path\\to\\english-toolbox"
+```
 
-The original package states that it is free forever and resale is prohibited. No general permission to redistribute a modified full bundle was located. Keep this repository private; do not publish the full toolbox or bundled third-party binaries without permission and satisfaction of the applicable licenses.
+The second directory must not already exist. The helper checks the source hashes of all 248 files, applies the display-text catalog, and verifies the entire result. It never launches the toolbox or edits the original folder. The launcher in the English copy retains its original filename (`中兴家族工具箱.bat`) to avoid breaking internal references.
+
+- [Localization instructions](localization/README.md)
+- [Static verification and limitations](docs/localization-audit.md)
+- [Primary menu reference](docs/main-menu.md)
+- [Original author and third-party credits](CREDITS.md)
+
+## Safety and permission
+
+Static localization checks passed, but real Windows runtime behavior and flashing have not been tested. Do not use this localized copy on a real phone until it has undergone independent Windows VM testing and operation-specific verification. The original tool includes a legacy EDL option marked unmaintained for some models.
+
+The original package states that it is free forever and resale is prohibited. A general permission to redistribute the modified full bundle was not found. Keep this repository private. No bundled executable, firmware or original archive is included. Preserve original notices and obtain permission before redistributing the full bundle.

@@ -1,13 +1,17 @@
-# Initial localization overlay
+# Offline English localization
 
-The catalog contains the first reviewed translation of main menu and startup text. It is incomplete, and is **not a flashing release**.
+The version 2 catalog covers the reviewed script UI, diagnostic/log messages, device and region display labels and text documentation in the test version 2026121801.
 
-It is pinned to the original 2026121801 package. Original file and line SHA-256 checks prevent it from being applied to mismatched revisions. Device choices, control flow, Windows code page, and CRLF line endings are preserved. The original creator's handle remains in Chinese by design.
+## Apply
 
-The supplied Python 3.10+ helper is for maintainers; it only copies and edits text and never executes the toolbox. The target folder must not exist. It should be outside the original extracted toolbox.
+With Python 3.10+ installed, run from the repository root:
 
-```text
-python localization/apply.py "<original extracted folder>" "<new localized folder>"
+```powershell
+python localization/apply.py "C:\\path\\to\\original-toolbox" "C:\\path\\to\\english-toolbox"
 ```
 
-The new folder is an incomplete localization for review only. A full-scope translation and safe Windows VM validation are still required.
+Use the root containing the original `中兴家族工具箱.bat` and `bin` directory. The English destination must not exist, must be outside the original, and is a new copy. The helper refuses mismatched files or an altered inventory, and verifies the output hashes and original inventory before reporting success.
+
+The catalog is divided into five parts. Each record specifies the original encoding, exact input and result SHA-256, and permitted display-only spans; documentation-only records may replace the full document. The original inventory pins every file, including binaries. The initial `main-menu.json` is historical and is not used by the version 2 helper.
+
+No toolbox executables or shell commands are executed by the helper. This is a static verification, not a Windows runtime test. Use a disposable Windows VM disconnected from a phone for initial functional review.

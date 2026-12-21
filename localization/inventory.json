@@ -1,0 +1,994 @@
+{
+ "Magisk29.0.apk": {
+  "sha256": "99d40df1a68a05a5e78452a9cd4f2d753434d7622baeeb44ea14ae8238c1a9ca",
+  "size": 11801932
+ },
+ "bin/calc.bat": {
+  "sha256": "8e1b9b79fabae478e720c3a204298c88c6644159c0ad13bbf29ff3db332a8865",
+  "size": 8051
+ },
+ "bin/chkdev.bat": {
+  "sha256": "6d1e1268192393b78035dac50fc4586c0bdd89e897d492577d3df01f163e7df6",
+  "size": 12529
+ },
+ "bin/clean.bat": {
+  "sha256": "d2b0083b48f0b551cb87b1a3c655226865bb486050d2c8eeab9f029554f6a1a0",
+  "size": 10412
+ },
+ "bin/conf/dev.csv": {
+  "sha256": "bdfc672774b87ef131b9f022d3dc85c1a28c5fcc62b4bb28b8d60c69de84b1ac",
+  "size": 3889
+ },
+ "bin/conf/fixed.bat": {
+  "sha256": "f8bd2735dade8263e35f216e7796cfc4de25d02b867e15e88cad437cd455d871",
+  "size": 55
+ },
+ "bin/dl.bat": {
+  "sha256": "21fd563da92b9e3493f350f1b35a184c433150c02bd16fc0c8437ed54447054d",
+  "size": 16598
+ },
+ "bin/framework.bat": {
+  "sha256": "2c616c16e4517bd94cc5e7a32f7f527ec1bb34b1a01e04e8184ac816e04ab712",
+  "size": 21572
+ },
+ "bin/imgkit.bat": {
+  "sha256": "14f8dbb8699cf84e8961f85365629e233785de5d8ddc0f7e1fd0662f1b804e0d",
+  "size": 173449
+ },
+ "bin/info.bat": {
+  "sha256": "db3a1d8dbfb34a265f5451a4e741225801f8dc309c8cd41adf099deae9b43a2e",
+  "size": 20318
+ },
+ "bin/input.bat": {
+  "sha256": "ec2da8e1d6b331cd4af37228b0db1c6a7de728c4693c81e43023b5debfb3908d",
+  "size": 2172
+ },
+ "bin/log.bat": {
+  "sha256": "e6a362880cd12cd2e45d863ed432cd36922c4c1a358fabb3f5a6428c889ad31c",
+  "size": 623
+ },
+ "bin/open.bat": {
+  "sha256": "b96e82932efb40caa09cc2ce4b259a70115099f61db01975138af817858ae964",
+  "size": 1293
+ },
+ "bin/partable.bat": {
+  "sha256": "48161275fd7ca810d5ea49b1e2aae9663f4ee583db292709639652e0e2bb3b43",
+  "size": 18504
+ },
+ "bin/pic/blunlockedfeatures.jpg": {
+  "sha256": "f1fdd3381c0c4e99ac87b3c1e9def6e8ccbd3e31a26e333958f658bf1c7186d7",
+  "size": 154846
+ },
+ "bin/pic/fastboot.jpg": {
+  "sha256": "15165fb8e8e5c302ac10390b282cd8bf128626afd28971b8d662c71208b9ccfe",
+  "size": 373935
+ },
+ "bin/pic/magiskqa.jpg": {
+  "sha256": "45862f659a4c6bae3e2d131cffea669d57e274c696a06000e292df1b8ddfe96c",
+  "size": 559439
+ },
+ "bin/pic/unlockbl.jpg": {
+  "sha256": "683fda8f5b2c649475f07c3e45b136711d3403a57f9b9a87bacca1c7d85a107b",
+  "size": 117979
+ },
+ "bin/pic/unlockbl_efisp.jpg": {
+  "sha256": "63f1968da4bf999b4a9cc1147c9039abc7a93ec31250a8b3fb0396a6aa4287d9",
+  "size": 172873
+ },
+ "bin/random.bat": {
+  "sha256": "b70aba288cbbdd443b5bed38358772e467976bfd494ba95feb7064cbb4868daa",
+  "size": 1253
+ },
+ "bin/read.bat": {
+  "sha256": "ea1f8146e7d004e4c3b4d4848f66b48cb30d79300ac04f9dfb89d21495648288",
+  "size": 10784
+ },
+ "bin/reboot.bat": {
+  "sha256": "4105bab962c9a177df2684ce42bc1206825e8ecdef534fdb33b567f0e315e8fb",
+  "size": 7603
+ },
+ "bin/res/NP01J/devprg": {
+  "sha256": "9ee00906452edeff1323dbb1ce77f056146149e36c26bbd8ccacc06caa91e9f8",
+  "size": 1491364
+ },
+ "bin/res/NP02J/avbexploit_uefisource.bat": {
+  "sha256": "83e4bccac310560edcad390c8dd60269c7b9240f0345e4be273b814bc7f5f235",
+  "size": 36
+ },
+ "bin/res/NP02J/devprg": {
+  "sha256": "74db950c956c5028222cb68a98b5015d3dff2017062d238d5a73e6c6097ffb61",
+  "size": 1633124
+ },
+ "bin/res/NP03J/abl_unlock.elf": {
+  "sha256": "56ac6c9749039dd458c208f411053d8bd5f167d1ae837bb0fbb2ed581ad1c7fe",
+  "size": 1048576
+ },
+ "bin/res/NP03J/devprg": {
+  "sha256": "819b3b5eb7cf62071ad27a6266534b6974cf10cda46ea410941308f6cf68ce7d",
+  "size": 1553396
+ },
+ "bin/res/NP03J/variantflag.csv": {
+  "sha256": "58740b743192c373d3c85c43c5e7f602a4068bdbdfd605334743a08428b1086e",
+  "size": 152
+ },
+ "bin/res/NP05J/abl_unlock.elf": {
+  "sha256": "57af5d8b4e72cfd736b9f5ffe0854383defa918c806dfb2b2a3b763d8cb689d1",
+  "size": 1048576
+ },
+ "bin/res/NP05J/abl_unlock.txt": {
+  "sha256": "9f8d99b2be4f751f4f073b13074d98bff77c64ab9b5dd1fafb79d1a712424157",
+  "size": 31
+ },
+ "bin/res/NP05J/avbexploit_uefisource.bat": {
+  "sha256": "04269e396b7a74f18c2121c5feeb974af0236c4fddc8c21d75b0868de9659894",
+  "size": 36
+ },
+ "bin/res/NP05J/devprg": {
+  "sha256": "733465cd7b4fac7fc4e49670819b0d5b0a5981d85ee4b8da1056d08035c23105",
+  "size": 1659300
+ },
+ "bin/res/NP05J/variantflag.csv": {
+  "sha256": "a382be3000e02e86aa69a0ecc012fe8de151388177c855ef679e492a58de7408",
+  "size": 245
+ },
+ "bin/res/NP06J/devprg/multi_image.mbn": {
+  "sha256": "1d89c4ba605b11a0ef41d80405960d82217fdb31259356ecd9793ee62b0c3798",
+  "size": 12088
+ },
+ "bin/res/NP06J/devprg/multi_image_qti.mbn": {
+  "sha256": "f21f9a2f1df7094efc3689f2061128853f6456f6e39cbe6c5210531568c90a96",
+  "size": 12088
+ },
+ "bin/res/NP06J/devprg/prog_firehose_ddr.elf": {
+  "sha256": "e7d08ff5c172611ab7c8525664fa81c768372cc86ff5eb39fb3e633a2075d634",
+  "size": 312020
+ },
+ "bin/res/NP06J/devprg/qsahara_device_programmer.xml": {
+  "sha256": "a6bd268ed38d3b9a60433977a4ddf3ac196ce3a7cb470671b43193504cdf11b5",
+  "size": 590
+ },
+ "bin/res/NP06J/devprg/sequencer_ram.elf": {
+  "sha256": "d7dc67ddd77332e558d14b7acb82bc42e1be66a07786403c96b655f46d019636",
+  "size": 4864
+ },
+ "bin/res/NP06J/devprg/signed_firmware_soc_view.elf": {
+  "sha256": "b23bbf8532ed4e0858933be8ea8ec483554c20219e2535728b3a52b17de68417",
+  "size": 203840
+ },
+ "bin/res/NP06J/devprg/tme_config.elf": {
+  "sha256": "68a3d4c3451328c0686fecb5f4cb65d391687e810cde27293263079307562efd",
+  "size": 43760
+ },
+ "bin/res/NP06J/devprg/xbl_config_devprg.elf": {
+  "sha256": "27e16ec455d33cbabaa11bab52e9bb7c27407575557457f95fbbebd0c0395274",
+  "size": 180928
+ },
+ "bin/res/NP06J/devprg/xbl_sc.elf": {
+  "sha256": "b18c447274e63612634c8cfcad6a12b7115198df9fdfb2d389acd0be6bba595a",
+  "size": 1178592
+ },
+ "bin/res/NX563J/devprg": {
+  "sha256": "b51d173a31fcfcff7257a7c20793e854db88aba1990a107e7fb400678dbd99f1",
+  "size": 598320
+ },
+ "bin/res/NX606J/abl_unlock.elf": {
+  "sha256": "2e92333830d16626c6d7fb7dac92bb9bc0558ab323d7d2b3fef35ca5e2baea27",
+  "size": 151552
+ },
+ "bin/res/NX606J/devprg": {
+  "sha256": "2dfcc11cff8d355c906965db0e09aa72bf5577bba156849b791bd02d85a84e27",
+  "size": 680417
+ },
+ "bin/res/NX609J/devprg": {
+  "sha256": "c338312883cbbfbd19e24f2e25ba071cb6526025deaead3bffc8d8f52b617e55",
+  "size": 595424
+ },
+ "bin/res/NX616J/abl_unlock.elf": {
+  "sha256": "f07a0c368b2811dab6a2110d0833b9340f816407aae678152f7a319f4863e22f",
+  "size": 1048576
+ },
+ "bin/res/NX616J/devprg": {
+  "sha256": "2dfcc11cff8d355c906965db0e09aa72bf5577bba156849b791bd02d85a84e27",
+  "size": 680417
+ },
+ "bin/res/NX619J/devprg": {
+  "sha256": "7a5670b78650b32cfe1027d1eea838f74e97fb3a7f6d88a4ed8f6489fcc43d8a",
+  "size": 680425
+ },
+ "bin/res/NX629J/devprg": {
+  "sha256": "34577ab36e1688d48787c5b2c99042006ff5507c6e1c62f6af573640f0bae367",
+  "size": 716216
+ },
+ "bin/res/NX651J/devprg": {
+  "sha256": "3d704d862e90b7034235793c4538c7d157835381417f4a0c20788c8ee94ff335",
+  "size": 677496
+ },
+ "bin/res/NX659J/devprg": {
+  "sha256": "e73d6e62e51889239cda6ab05ec466d547199e42a1955a24ca165518a91ad27c",
+  "size": 700624
+ },
+ "bin/res/NX669J/devprg": {
+  "sha256": "7d1754cd57c3b22914e931a0fc2a130f2ae85b7b87afc725cf2c9fba123c0179",
+  "size": 964232
+ },
+ "bin/res/NX679J/devprg": {
+  "sha256": "4bd2c7679d97856df1100370d41a5467c9adf965f5237df1a6ff3a19a594ce56",
+  "size": 1580132
+ },
+ "bin/res/NX679S/devprg": {
+  "sha256": "1d39f6c818415a18a22fbb3bb137995b23da68623222cd8c34ad1b6215703d5c",
+  "size": 1567540
+ },
+ "bin/res/NX701J/devprg": {
+  "sha256": "5db728ad808c250291337f8ae3642cc6b782ae5b29239b0af2ddadea1194305b",
+  "size": 1539124
+ },
+ "bin/res/NX709S/devprg": {
+  "sha256": "fe95f25ca990b204cc835868edd5b22721bb8e4d69033dac4c33f49bbdf2f750",
+  "size": 1567540
+ },
+ "bin/res/NX711J/abl_unlock.elf": {
+  "sha256": "a36f938ed0dade104616e601a747c3a2d81678b1396d79366563d4821e11ab90",
+  "size": 1048576
+ },
+ "bin/res/NX711J/devprg": {
+  "sha256": "b505c376c142ef504ccd45bc0ce8c8152e829744c89740ac8a01b406fd324c71",
+  "size": 1735524
+ },
+ "bin/res/NX721J/abl_unlock.elf": {
+  "sha256": "196876875fa02a87f8bec79f0a25d1db33bb3ce006839c15bdedb68a81216e5a",
+  "size": 1048576
+ },
+ "bin/res/NX721J/devprg": {
+  "sha256": "01e4f38fd9ffff2056baffde8123ebe966feb6279f2be71bf831729ba66954d9",
+  "size": 1553396
+ },
+ "bin/res/NX721J/variantflag.csv": {
+  "sha256": "00f63dcc09bc21ef18b48eb202f8b15098eb682225b79161cbc94ab27d9d830e",
+  "size": 332
+ },
+ "bin/res/NX729J/abl_unlock.elf": {
+  "sha256": "dd6fd0ae652c501bd5ba86723860b1a0b98bbc9ad0a18d933ca43b098fbd9b74",
+  "size": 212792
+ },
+ "bin/res/NX729J/devprg": {
+  "sha256": "b85fb0e651f88f12e3c9b7b56c0f7229449c410f87fc20c6bc35698516383297",
+  "size": 1768340
+ },
+ "bin/res/NX733J/abl_unlock.elf": {
+  "sha256": "896cc43f6bb55b618ca05406cc9ca9bcf2d5798f60bbea2a0c483714a20c4f0e",
+  "size": 1048576
+ },
+ "bin/res/NX733J/abl_unlock.txt": {
+  "sha256": "022ce21529100a9003824232e990a77e76af680104a240b17699425e31f05ee1",
+  "size": 98
+ },
+ "bin/res/NX733J/avbexploit_uefisource.bat": {
+  "sha256": "04269e396b7a74f18c2121c5feeb974af0236c4fddc8c21d75b0868de9659894",
+  "size": 36
+ },
+ "bin/res/NX733J/devprg": {
+  "sha256": "0aab3f764c8ffa28ae84dee5bafb26f8ad21d6ee626adb375b1a1b483316783c",
+  "size": 1679780
+ },
+ "bin/res/NX733J/variantflag.csv": {
+  "sha256": "2b6f9f5c2a5befbad8e3fdf0c26b9b27a3b31f3ec677143e75d7533a6c9a98c1",
+  "size": 254
+ },
+ "bin/res/NX737J/abl_unlock.elf": {
+  "sha256": "2232bd6a83ae6f4ccb2149f6ebdc8acae6620830d71d2b69c0ae15adcfe9ac9a",
+  "size": 1048576
+ },
+ "bin/res/NX737J/abl_unlock.txt": {
+  "sha256": "d1a4b58747f6747236d117a7440d62ff1a575a08018be9792d34cd2f53c811ab",
+  "size": 106
+ },
+ "bin/res/NX737J/avbexploit_uefisource.bat": {
+  "sha256": "04269e396b7a74f18c2121c5feeb974af0236c4fddc8c21d75b0868de9659894",
+  "size": 36
+ },
+ "bin/res/NX737J/devprg": {
+  "sha256": "733465cd7b4fac7fc4e49670819b0d5b0a5981d85ee4b8da1056d08035c23105",
+  "size": 1659300
+ },
+ "bin/res/NX737J/variantflag.csv": {
+  "sha256": "58740b743192c373d3c85c43c5e7f602a4068bdbdfd605334743a08428b1086e",
+  "size": 152
+ },
+ "bin/res/NX741J/abl_unlock.elf": {
+  "sha256": "5e936f327621faf3f1d8fb3f407e1c9d173c8fd370156e7df545c793579ecb89",
+  "size": 1048576
+ },
+ "bin/res/NX741J/abl_unlock.txt": {
+  "sha256": "984363c52b74e4bc5d93eee33b6881eede6f6abaa69fdb0041ddc61f3ed53d34",
+  "size": 112
+ },
+ "bin/res/NX741J/devprg/multi_image.mbn": {
+  "sha256": "373fca23632eabda4ee58b79e22b612e435511aed9004c60a1dd8f17ca6e7eb2",
+  "size": 12088
+ },
+ "bin/res/NX741J/devprg/multi_image_qti.mbn": {
+  "sha256": "a98c7ae167f5d0daf947dc707e3c3679ea438f30ea6ebc510edf15655a14d223",
+  "size": 12088
+ },
+ "bin/res/NX741J/devprg/prog_firehose_ddr.elf": {
+  "sha256": "0fcf76d0b170e611a96817d95032b78e1ab9aeb9acecf59e52ab721c0b8f407a",
+  "size": 307924
+ },
+ "bin/res/NX741J/devprg/qsahara_device_programmer.xml": {
+  "sha256": "433749ae084aa0f1b4016b29619b0b0c377d4b2cd22d8a48b423ca6d9cbc83ca",
+  "size": 564
+ },
+ "bin/res/NX741J/devprg/sequencer_ram.elf": {
+  "sha256": "d7dc67ddd77332e558d14b7acb82bc42e1be66a07786403c96b655f46d019636",
+  "size": 4864
+ },
+ "bin/res/NX741J/devprg/signed_firmware_soc_view.elf": {
+  "sha256": "3d7d626958aedfdb72fe0965b9c6830ff3ab8fa1ea4e5fd44aaae9da5be7a492",
+  "size": 203840
+ },
+ "bin/res/NX741J/devprg/tme_config.elf": {
+  "sha256": "9080d84be39e44961118fa1ed657c02eb4a0e8153eaa9042c71f25bc964022ab",
+  "size": 43760
+ },
+ "bin/res/NX741J/devprg/xbl_config_devprg.elf": {
+  "sha256": "82e901c8235f7521764e30dca74380d82826b09546b06754473105791391de01",
+  "size": 189120
+ },
+ "bin/res/NX741J/devprg/xbl_sc.elf": {
+  "sha256": "228b94ff607834b01d355900386c0a0290a093f73db8c2b225d2921e6d9ef545",
+  "size": 1170400
+ },
+ "bin/res/NX741J/variantflag.csv": {
+  "sha256": "0badb0127c6a0073726848f2debf943f983b5469f4a4c715dc32a8c005bee105",
+  "size": 432
+ },
+ "bin/res/NX769J/abl_unlock.elf": {
+  "sha256": "196876875fa02a87f8bec79f0a25d1db33bb3ce006839c15bdedb68a81216e5a",
+  "size": 1048576
+ },
+ "bin/res/NX769J/devprg": {
+  "sha256": "01e4f38fd9ffff2056baffde8123ebe966feb6279f2be71bf831729ba66954d9",
+  "size": 1553396
+ },
+ "bin/res/NX769J/variantflag.csv": {
+  "sha256": "4b6f48b4ef574bbb854b5f527be0dac5cacdbf8117807139c3e743d0bfb18c50",
+  "size": 468
+ },
+ "bin/res/NX779J/abl_unlock.elf": {
+  "sha256": "6e68152cdfd692b41d67b625103eb99b16c97754c9c40eb32b2893c3a243c7ca",
+  "size": 1048576
+ },
+ "bin/res/NX779J/abl_unlock.txt": {
+  "sha256": "8fdbb8e59f89e4ad52b994db212c6b07a018810ebd2a9b4089c0ad00c336bf74",
+  "size": 38
+ },
+ "bin/res/NX779J/avbexploit_uefisource.bat": {
+  "sha256": "83e4bccac310560edcad390c8dd60269c7b9240f0345e4be273b814bc7f5f235",
+  "size": 36
+ },
+ "bin/res/NX779J/devprg": {
+  "sha256": "66bf38f45843afbd0185baedced44a4d85d6fbd41c683107d70390afc2a12984",
+  "size": 1553396
+ },
+ "bin/res/NX779J/variantflag.csv": {
+  "sha256": "58740b743192c373d3c85c43c5e7f602a4068bdbdfd605334743a08428b1086e",
+  "size": 152
+ },
+ "bin/res/NX789J/abl_unlock.elf": {
+  "sha256": "3fe8b42f0201a87d41ec95e90f6fe003768b6bd9f041e0f8cd3bce76644a4dd1",
+  "size": 1048576
+ },
+ "bin/res/NX789J/abl_unlock.txt": {
+  "sha256": "c180819637e6331995135613f788e826e5f0cd1248d333c33df95dd2de863923",
+  "size": 87
+ },
+ "bin/res/NX789J/avbexploit_uefisource.bat": {
+  "sha256": "04269e396b7a74f18c2121c5feeb974af0236c4fddc8c21d75b0868de9659894",
+  "size": 36
+ },
+ "bin/res/NX789J/devprg": {
+  "sha256": "0aab3f764c8ffa28ae84dee5bafb26f8ad21d6ee626adb375b1a1b483316783c",
+  "size": 1679780
+ },
+ "bin/res/NX789J/variantflag.csv": {
+  "sha256": "bcc0d0c2e98883d18c84b74ce8cd1157d381108f118dd979c293ee1c184607d4",
+  "size": 432
+ },
+ "bin/res/NX799J/abl_unlock.elf": {
+  "sha256": "efe3db024f0ee48fc8ed6886dec80eb25af5729d5b903ca11d679502d497416d",
+  "size": 1048576
+ },
+ "bin/res/NX799J/abl_unlock.txt": {
+  "sha256": "a5deca3b751f68bc8e7b5e599546e327eb0de73034aa364c0a1999a15817e5b1",
+  "size": 55
+ },
+ "bin/res/NX799J/avbexploit_uefisource.bat": {
+  "sha256": "04269e396b7a74f18c2121c5feeb974af0236c4fddc8c21d75b0868de9659894",
+  "size": 36
+ },
+ "bin/res/NX799J/devprg": {
+  "sha256": "733465cd7b4fac7fc4e49670819b0d5b0a5981d85ee4b8da1056d08035c23105",
+  "size": 1659300
+ },
+ "bin/res/NX799J/variantflag.csv": {
+  "sha256": "58740b743192c373d3c85c43c5e7f602a4068bdbdfd605334743a08428b1086e",
+  "size": 152
+ },
+ "bin/res/NX809J/abl_unlock.elf": {
+  "sha256": "e6ae2a6c08abc3dde5430cf93a06a606ce208a570e69b1a9c4c7625592045e6d",
+  "size": 1048576
+ },
+ "bin/res/NX809J/abl_unlock.txt": {
+  "sha256": "f3b2d9ca0c57b3212f1a8914c8d285a92ea305a6de2666b8bd47395a76b4ab56",
+  "size": 49
+ },
+ "bin/res/NX809J/devprg/multi_image.mbn": {
+  "sha256": "c3d2ad9c38c5e6b03f87421473b8c00680b11df7bc8f5804e85164fa3e768544",
+  "size": 12088
+ },
+ "bin/res/NX809J/devprg/multi_image_qti.mbn": {
+  "sha256": "a98c7ae167f5d0daf947dc707e3c3679ea438f30ea6ebc510edf15655a14d223",
+  "size": 12088
+ },
+ "bin/res/NX809J/devprg/prog_firehose_ddr.elf": {
+  "sha256": "333a05c1039aa3bcdfc1e9688765b20c93438b3faf6e7c42cb25ed415806b2a6",
+  "size": 307924
+ },
+ "bin/res/NX809J/devprg/qsahara_device_programmer.xml": {
+  "sha256": "433749ae084aa0f1b4016b29619b0b0c377d4b2cd22d8a48b423ca6d9cbc83ca",
+  "size": 564
+ },
+ "bin/res/NX809J/devprg/sequencer_ram.elf": {
+  "sha256": "d7dc67ddd77332e558d14b7acb82bc42e1be66a07786403c96b655f46d019636",
+  "size": 4864
+ },
+ "bin/res/NX809J/devprg/signed_firmware_soc_view.elf": {
+  "sha256": "2df5b3bddadf72c3dd0149a9413eb72fca9083ec39a2c77fa3e02fd45fd041da",
+  "size": 203840
+ },
+ "bin/res/NX809J/devprg/tme_config.elf": {
+  "sha256": "ee127e978eb6ad389f176f8aaff166d4afae9ab6b75ef3b914d6e975a4e308c4",
+  "size": 43760
+ },
+ "bin/res/NX809J/devprg/xbl_config_devprg.elf": {
+  "sha256": "3027f0174fd70c3354ec3c29d0b6e06d4f3f772879eb113fb2892b13931b6352",
+  "size": 189120
+ },
+ "bin/res/NX809J/devprg/xbl_sc.elf": {
+  "sha256": "877e7f4433cb9ba34d07f993dc8edc3accae1ff67b5ed50d478c42c229cc2281",
+  "size": 1170400
+ },
+ "bin/res/NX809J/variantflag.csv": {
+  "sha256": "53d6ab35903c5b00be847e0699b1f33c539184813bc4c8d83479304b424c9260",
+  "size": 342
+ },
+ "bin/res/NX819J/devprg/DCB_LP5_V2_ASIC.elf": {
+  "sha256": "6d327cde87f4d3cec10353d3aa1780a6fe6cee658941cdc9917e407b295811b9",
+  "size": 69448
+ },
+ "bin/res/NX819J/devprg/multi_image.mbn": {
+  "sha256": "6778638f56c5f15bb84d5e35d57c77695f27d304e153a74234dc34a34d06c218",
+  "size": 12104
+ },
+ "bin/res/NX819J/devprg/multi_image_qti.mbn": {
+  "sha256": "b597636a9a2fb6827ea724ed1dbd90f69634d5b6eb6fd99af92aed36ed8d9b9c",
+  "size": 12104
+ },
+ "bin/res/NX819J/devprg/prog_firehose_ddr.elf": {
+  "sha256": "27100d6dfea482469dde74ff2228956e44fb9856211fb6ebf5bc0d6c0de2c6e8",
+  "size": 270344
+ },
+ "bin/res/NX819J/devprg/qsahara_device_programmer.xml": {
+  "sha256": "d8d7e5033e12eeb1e6f412b8dec05b6789483d9ce76bc557e9f163b079843609",
+  "size": 622
+ },
+ "bin/res/NX819J/devprg/sequencer_ram.elf": {
+  "sha256": "2b7e1f58e68d600c4fa732aece96b15a1e4617c86c176373c7293f55803e26af",
+  "size": 4864
+ },
+ "bin/res/NX819J/devprg/signed_firmware_soc_view.elf": {
+  "sha256": "52c119f932dfd3d3466078c518df0ad98db446e83e8db2167c65948c00aa85cd",
+  "size": 304172
+ },
+ "bin/res/NX819J/devprg/tme_config.elf": {
+  "sha256": "94bfb5f1841e588255930141ca4726caa8aa364af3acd240f065d3a6670e0f1c",
+  "size": 86748
+ },
+ "bin/res/NX819J/devprg/xbl_config_devprg.elf": {
+  "sha256": "88c2c3c8f271076c4582e226625d587533454bef946e9cff9bfd21b742962223",
+  "size": 167896
+ },
+ "bin/res/NX819J/devprg/xbl_sc.elf": {
+  "sha256": "0a3db5166727553b5e2583af6d6d5512d1e63e77ff038d110641489a20d24dfe",
+  "size": 1114988
+ },
+ "bin/res/P636A01/devprg": {
+  "sha256": "8689fc7c7983bb40bde205b9e744517af27089a859b2953de92c25d168a30abb",
+  "size": 605776
+ },
+ "bin/res/P725A12/abl_unlock.elf": {
+  "sha256": "3169b50fd5248b7d7a43ee2bd29909fcaee4a865d1165a068f479b46ac289fce",
+  "size": 159744
+ },
+ "bin/res/P725A12/devprg": {
+  "sha256": "ce0820736c2e49fb235fd8dc7fac88a2900bdc15121319c01fbd2976c961f0e9",
+  "size": 679612
+ },
+ "bin/res/P768A02/abl_unlock.elf": {
+  "sha256": "3169b50fd5248b7d7a43ee2bd29909fcaee4a865d1165a068f479b46ac289fce",
+  "size": 159744
+ },
+ "bin/res/P768A02/devprg": {
+  "sha256": "ce0820736c2e49fb235fd8dc7fac88a2900bdc15121319c01fbd2976c961f0e9",
+  "size": 679612
+ },
+ "bin/res/P845A02/abl_unlock.elf": {
+  "sha256": "e1f5c98ae6acc79389da580798ec54840cf36f4baf3fac906fbfd54b0de8ad67",
+  "size": 135168
+ },
+ "bin/res/P845A02/devprg": {
+  "sha256": "403a2b752dbdac79fdfe11a2d4ef258ff9806cec3c21b5c4d70b40f8a4af0254",
+  "size": 683905
+ },
+ "bin/res/P855A01/abl_unlock.elf": {
+  "sha256": "f73d9b2c42c9ca3b50ebd7a8a5f1b4ff7ee6e6c22ef8307973343c77d99eaca4",
+  "size": 151552
+ },
+ "bin/res/P855A01/devprg": {
+  "sha256": "78be76a1d381e0039e39a7548ac4b205336c43d3ed27492904b5f525585ba43d",
+  "size": 721000
+ },
+ "bin/res/P855A23/abl_unlock.elf": {
+  "sha256": "f73d9b2c42c9ca3b50ebd7a8a5f1b4ff7ee6e6c22ef8307973343c77d99eaca4",
+  "size": 151552
+ },
+ "bin/res/P855A23/devprg": {
+  "sha256": "78be76a1d381e0039e39a7548ac4b205336c43d3ed27492904b5f525585ba43d",
+  "size": 721000
+ },
+ "bin/res/P865A02/abl_unlock.elf": {
+  "sha256": "1c1e66c00c2855e9e98eba56e4d608f45993a742396810d54a872c0e7ad48f91",
+  "size": 1048576
+ },
+ "bin/res/P865A02/devprg": {
+  "sha256": "707162f9c00ce02a9d5dbac0f8d7eed7ae78e9aee1c32c2be58bef8f7ed54d12",
+  "size": 703296
+ },
+ "bin/res/P870A01/devprg": {
+  "sha256": "3159fcb5c2c5251831461e393aee0f9eee935c53a968afec3deef800b24a5b13",
+  "size": 685520
+ },
+ "bin/res/P875A02/abl_unlock.elf": {
+  "sha256": "7c9143fea8f52643141e52fb9ae7e081c55dab547057bc765d64e541b198e38b",
+  "size": 159744
+ },
+ "bin/res/P875A02/devprg": {
+  "sha256": "a144ddc47efcefaaf12ab1da7a146659f22c78dd441dadf3f25ce038ecc0b22a",
+  "size": 956040
+ },
+ "bin/res/TP1803/devprg": {
+  "sha256": "611d5a8ee2ecfd0d315a57e15d4d734123a1b564a05267b72fffa6ab39df4048",
+  "size": 724720
+ },
+ "bin/res/ailsa_ii/aboot_unlock.mbn": {
+  "sha256": "66b096a0f0d661bbc80177f50fb03adca5dbf1b308eb7e581d596ad67721b7b4",
+  "size": 1048576
+ },
+ "bin/res/ailsa_ii/devprg": {
+  "sha256": "ab4a9b116e28c2393213efdd1a003c3fabef4af9b0c82ab1a07c113979e08192",
+  "size": 442516
+ },
+ "bin/res/ailsa_ii/fbop_unlock.img": {
+  "sha256": "af220154d890ff0e5960069b70ac3764e5a7d3ec836a4e18656a51a0fdd1fda7",
+  "size": 9516
+ },
+ "bin/scrcpy.bat": {
+  "sha256": "cc0fdc5453333ba78ba015a436a06533c8a29c53ba5a502ea94387f6657190fe",
+  "size": 1708
+ },
+ "bin/sel.bat": {
+  "sha256": "38387c59378f1eb4bb111d3f43a8532784fb2d12ee657d676bf6621faf1dd1c2",
+  "size": 3911
+ },
+ "bin/slot.bat": {
+  "sha256": "6134413ade51065428dcb39ea1e0099bffbfcfaddbe3486523661ac3dd78fa2b",
+  "size": 11931
+ },
+ "bin/tool/Android/bootctl": {
+  "sha256": "7609b881109a1737d168ca4f41ae1bb7b0a43cea077450ac822798e9e2f3663b",
+  "size": 19832
+ },
+ "bin/tool/Android/busybox": {
+  "sha256": "03ac599984d511f41c1571814a85ad41a92ddd4d21691bff239b32f5e74dc49b",
+  "size": 1885888
+ },
+ "bin/tool/Android/frp_unlock.img": {
+  "sha256": "3bb83db920a2df28dea9a933dbffb13590226ae114dfb08f0afbd1a9c8050bbd",
+  "size": 524288
+ },
+ "bin/tool/Android/misc_tofastbootd.img": {
+  "sha256": "aa74ffff731be318de04007336aaf503c214e15e1dab93fc155e8bb98a910907",
+  "size": 8192
+ },
+ "bin/tool/Android/misc_tofastbootd_2.img": {
+  "sha256": "f1b5f0019a2e31fe4977b185fa843745e03a9508987c4fcd87b5568558a11200",
+  "size": 8192
+ },
+ "bin/tool/Android/misc_torecovery.img": {
+  "sha256": "837cb829cafa2a6f620266319708ef8820e74717981ee63250afb007c521eed3",
+  "size": 8192
+ },
+ "bin/tool/Android/misc_wipedata.img": {
+  "sha256": "b49bfca712684e14b0543456b4f6b324c2093f1071f425eb3d38c4ad91359ccb",
+  "size": 8192
+ },
+ "bin/tool/Android/mke2fs": {
+  "sha256": "a9896152069e343dd6df01c144e8714e9a455125195bb9b2c07e1aaaf163c69e",
+  "size": 1149064
+ },
+ "bin/tool/Android/mkfs.exfat": {
+  "sha256": "1ddd2ba1a668c654e63f7bc12fa7b03a50a8a5a250dfb41e1ecf7b1792783a98",
+  "size": 731240
+ },
+ "bin/tool/Android/mkfs.fat": {
+  "sha256": "9fdb57172166f680c4f5ef1d68d1d7530dd4e71d41cdd5e60f0a24b0218c50e2",
+  "size": 682776
+ },
+ "bin/tool/Android/mkntfs": {
+  "sha256": "27b0208948906e888658fe27c4bbe8b60e0428a961b27a5a7a8320c81923d92e",
+  "size": 977984
+ },
+ "bin/tool/Other/8e5gbl/efisp_empty.img": {
+  "sha256": "bbd05cf6097ac9b1f89ea29d2542c1b7b67ee46848393895f5a9e43fa1f621e5",
+  "size": 3145728
+ },
+ "bin/tool/Other/8e5gbl/gbl_lock.efi": {
+  "sha256": "c2885c35541d316ba99bb0ddb5311be1c1f0d3222a19f99e68f021269a9e9ca9",
+  "size": 40960
+ },
+ "bin/tool/Other/8e5gbl/gbl_superfastboot.efi": {
+  "sha256": "be36de1232a1f57863de68b6f4f4ed3259513db6c80db96691898f83238b6239",
+  "size": 200704
+ },
+ "bin/tool/Other/8e5gbl/gbl_unlock.efi": {
+  "sha256": "88918dd212fefe9d51c584513cbb7babebf395879d9edc2a02acd4246b5bcf5d",
+  "size": 40960
+ },
+ "bin/tool/Other/8e5gbl/readme.md": {
+  "sha256": "a9ed23576ae882a21c4b8f7baeb2aa358b08aadce316fb430e96ac163db1c9f7",
+  "size": 101
+ },
+ "bin/tool/Other/ReadAllFunc_Readme_Chs.txt": {
+  "sha256": "15143599cfa2491cd31b674519943e292d578e050950122cc6d51c57d25ba92b",
+  "size": 1713
+ },
+ "bin/tool/Other/ReadAllFunc_Readme_Eng.txt": {
+  "sha256": "395641ad63a59bcf41125c5728155fe3705c343a13c15ea525a4ff5d6405e95c",
+  "size": 2853
+ },
+ "bin/tool/Other/avbexploit/Littlenine/readme.md": {
+  "sha256": "73770a3716b2c9d3b36af6b2f84ba7b9385bf03a768c111eb527c4ba38bb8eb6",
+  "size": 1073
+ },
+ "bin/tool/Other/avbexploit/Littlenine/uefi_unlock_QC8E.img": {
+  "sha256": "1063b717720059f2b90d3faa6b14c4118baf7d49ddaed72c565cf267428212e4",
+  "size": 2244608
+ },
+ "bin/tool/Other/avbexploit/Littlenine/uefi_unlock_QC8Gen2.img": {
+  "sha256": "ec650224afce3dcd9df43240bc98faf1207f647c2e1a9a48f0d4a5d00aa729e2",
+  "size": 2113536
+ },
+ "bin/tool/Other/avbexploit/Littlenine/uefi_unlock_QC8Gen3.img": {
+  "sha256": "64ad3fc3ac2b2e64d17a99c17c2e4de2a1ae0ab24ea0c0bb3091679500a504ab",
+  "size": 2039808
+ },
+ "bin/tool/Other/avbexploit/Littlenine/uefi_unlock_QC8SGen3.img": {
+  "sha256": "e08b5e037b3d1edf46b96b75c9ef880fd82d793a970eb03cfb00bfb752722df4",
+  "size": 2367488
+ },
+ "bin/tool/Other/avbexploit/anonymous1/LICENSE": {
+  "sha256": "abb1978110d49c22f84db515afa0c946e9782ef925a60dca629415639f1e9ac7",
+  "size": 1937
+ },
+ "bin/tool/Other/avbexploit/anonymous1/readme.md": {
+  "sha256": "ae6768e70e137d926bafab4617e122622dce6c37432759d901f08125d4ec38e8",
+  "size": 1008
+ },
+ "bin/tool/Other/avbexploit/anonymous1/uefi_unlock_QC8E.img": {
+  "sha256": "87f077c1dd566fd8e98324c9e8c8232161528bb4a0cfce10424b1957e742d17d",
+  "size": 2707456
+ },
+ "bin/tool/Other/avbexploit/anonymous1/uefi_unlock_QC8E_new.img": {
+  "sha256": "4b801188f2c28b01458f3b265caa1da8dc75279b7d55771b6c6f5182fcbe0fe0",
+  "size": 2707456
+ },
+ "bin/tool/Other/frp_empty.img": {
+  "sha256": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+  "size": 524288
+ },
+ "bin/tool/Other/qualcomm_config.py": {
+  "sha256": "4ea0000112aa84a1e337dc40f28ca1d42efdc8860d9a13dd75c5576be8be81a8",
+  "size": 28710
+ },
+ "bin/tool/Other/tawexploit/gbl_superfastboot.img": {
+  "sha256": "612e3b9f009aa3d1d2986a006016a9584d3764aba58bec91bb881c651fcc538c",
+  "size": 487424
+ },
+ "bin/tool/Other/tawexploit/gbl_superfastboot_empty.img": {
+  "sha256": "6b74c3a1ea269f0fa12e1492a461fdffe5761a5b526b40571ad9fff7fa9fd8bf",
+  "size": 487424
+ },
+ "bin/tool/Win/7z.dll": {
+  "sha256": "8dd93adc6e06cb7a404d259e59b644ad49b69a5d4215de607baf659fabfb2c4c",
+  "size": 1314816
+ },
+ "bin/tool/Win/7z.exe": {
+  "sha256": "03433a171f2dad077d2cb55a84d966a04e414fe1235e1b9f793d308d680f7852",
+  "size": 349696
+ },
+ "bin/tool/Win/AdbWinApi.dll": {
+  "sha256": "db92f418f6c384faeebccadbc592fb339af3d51ecfec3ec04bd3572080247bae",
+  "size": 108136
+ },
+ "bin/tool/Win/AdbWinUsbApi.dll": {
+  "sha256": "3ba13420d47c60d958e0d5b333440f9895704879bb7c983b55f195717f621a3e",
+  "size": 73320
+ },
+ "bin/tool/Win/ECHOC.exe": {
+  "sha256": "dae45af0f593f84fce9412497715003832398572cbd29693f3041a32f22530e7",
+  "size": 54272
+ },
+ "bin/tool/Win/HexTool.exe": {
+  "sha256": "03e6d7bb72f4bb6c5e44320352d1d52616d3efa39d9ff32d56a695f8dc6fda05",
+  "size": 66560
+ },
+ "bin/tool/Win/Notepad3/Notepad3.exe": {
+  "sha256": "57e2e000f695a955154fcd24c2e031aac5000917307c9cacff499f22b211a71d",
+  "size": 3921800
+ },
+ "bin/tool/Win/Notepad3/Notepad3.ini": {
+  "sha256": "e99e46e11099ffa41c88898bd85e6e0d289ab15f354eca927bbdd15a583d1da8",
+  "size": 5626
+ },
+ "bin/tool/Win/Notepad3/Themes/Dark.ini": {
+  "sha256": "61abf4c43b442a86a2b4419dd8ab6c4ccb2937d84aec31997ed2109abefb4859",
+  "size": 8981
+ },
+ "bin/tool/Win/Notepad3/Themes/Obsidian.ini": {
+  "sha256": "de3a18c4daa8347b0b2dd8a7a4aa364cb721120214806209ebc2eb44eecf416e",
+  "size": 8491
+ },
+ "bin/tool/Win/Notepad3/Themes/Sombra.ini": {
+  "sha256": "b362dd80829c871c2c3122e170f4dc5205954ac61f89eb9f95ea9d11647b4590",
+  "size": 1859
+ },
+ "bin/tool/Win/Notepad3/grepWinNP3.exe": {
+  "sha256": "061e3c57c9ba346a108a8bbfbbf9916cff4114acf6ef90968408541148583165",
+  "size": 1131912
+ },
+ "bin/tool/Win/Notepad3/lng/mplng.dll": {
+  "sha256": "8da7e326335b7ac4b3c47cee5f88f088ca8beda7654a87395ec874c99d78b470",
+  "size": 19336
+ },
+ "bin/tool/Win/Notepad3/lng/np3lng.dll": {
+  "sha256": "fd4d476578b52aad9470aedb6c9337fa547bf183b98ae519751c1ec625ad5928",
+  "size": 19336
+ },
+ "bin/tool/Win/Notepad3/lng/zh-CN/mplng.dll.mui": {
+  "sha256": "ac3db310402281afd2fbf1e84b2c93c45d867e08212b2b357b99095a03587d35",
+  "size": 146824
+ },
+ "bin/tool/Win/Notepad3/lng/zh-CN/np3lng.dll.mui": {
+  "sha256": "57789e75c59ce179dabba39883f657262abc70a3958df5eb6c216cc60a8e6ba6",
+  "size": 314760
+ },
+ "bin/tool/Win/Notepad3/minipath.exe": {
+  "sha256": "009a0f766cbe9b5a972bc26ef649aabae0a2a62319133a747d3fc915168b7260",
+  "size": 960392
+ },
+ "bin/tool/Win/Notepad3/minipath.ini": {
+  "sha256": "da1801467202a178271798527a7bb3fbe7b5c7793ade3c923835f205cb7801b4",
+  "size": 4604
+ },
+ "bin/tool/Win/QCNTool.exe": {
+  "sha256": "3f88e4f3e0dbfbcda240bfa5bef8ca9f446f663d94a1c5c40f492e4e56133f93",
+  "size": 5686784
+ },
+ "bin/tool/Win/QMSL_MSVC10R.dll": {
+  "sha256": "2e2adc9ac0cd914ebc8e0816f37b633c7d3575092e59fd1fb7db2d31f7355787",
+  "size": 17894400
+ },
+ "bin/tool/Win/QSaharaServer.exe": {
+  "sha256": "f1274519d963995bb67bbf6394583b42c2b9182572fcb33b450bb818dc838dbd",
+  "size": 214016
+ },
+ "bin/tool/Win/TAwExploitPatcher.exe": {
+  "sha256": "cf309ec20a413d7933e936c9c413a5f883028969e911bb658b27b0bf023fc2f8",
+  "size": 34304
+ },
+ "bin/tool/Win/Vieas/ChineseTraditional.dll": {
+  "sha256": "901ed60d9b93f044f7d4aec8d6c070ba66b89ad5846286b4f11c982bc7911904",
+  "size": 31232
+ },
+ "bin/tool/Win/Vieas/Vieas.exe": {
+  "sha256": "f51a3d913ef0a722e02a2d819614f54e92b2ad0885019a8a663f1dd8af10447b",
+  "size": 1000960
+ },
+ "bin/tool/Win/Vieas/Vieas.ini": {
+  "sha256": "05c44cc0a130d38d5001510c5bfc201868029d7c2efd4504e3f2966fe05339b4",
+  "size": 2378
+ },
+ "bin/tool/Win/adb.exe": {
+  "sha256": "0e606318957baac81b997ccd8ee4bcdff79964a9921da07c716aea3e8d856af7",
+  "size": 5969000
+ },
+ "bin/tool/Win/busybox-bfflogviewer.exe": {
+  "sha256": "38d74863786cfdf537f78c0a3bf4bd5284b4d963fec59101e9faa94fedd31988",
+  "size": 579072
+ },
+ "bin/tool/Win/busybox.exe": {
+  "sha256": "38d74863786cfdf537f78c0a3bf4bd5284b4d963fec59101e9faa94fedd31988",
+  "size": 579072
+ },
+ "bin/tool/Win/calc.exe": {
+  "sha256": "05e711e7570516d097d1ef197467692de7aaada0289910af61e3b3b6f81784d3",
+  "size": 692736
+ },
+ "bin/tool/Win/devcon.exe": {
+  "sha256": "d7a1b51efd2bba2e730c763311514fd796bceaa39a4f4f3212dbd42e80edf419",
+  "size": 76288
+ },
+ "bin/tool/Win/devprgchk.exe": {
+  "sha256": "f8a79504c95b5f2d084ce715f350aa52251ec001a1c1c7dafdeba62b88ab94d7",
+  "size": 6656
+ },
+ "bin/tool/Win/fastboot.exe": {
+  "sha256": "e1b1537a9f5e73c746a96f6f2fe3461477320867a4206b7ece138ac1aeef5300",
+  "size": 1874536
+ },
+ "bin/tool/Win/fh_loader.exe": {
+  "sha256": "22507a0b28c2b4fb4fac227f06d8a504afc1ceeb7173920f9da7379f73bc5dba",
+  "size": 481280
+ },
+ "bin/tool/Win/filedialog.exe": {
+  "sha256": "b4fce116381a93b12d505dea543fb724cf41ca18971fbd9999d7b39d222ef23a",
+  "size": 256512
+ },
+ "bin/tool/Win/gap.exe": {
+  "sha256": "e54bf0de02de3aff0692fff3bc0e51424d59b663ba08bad7397904df0aaff436",
+  "size": 10240
+ },
+ "bin/tool/Win/gettime.exe": {
+  "sha256": "914777bd87a94009639ead784ef2d71ae8cc86f09c4e36eda36edd4bf9069a24",
+  "size": 230912
+ },
+ "bin/tool/Win/gpttool.exe": {
+  "sha256": "ebc24fa2105de8ed025e4a647d67decae8a18b14a5d71d952cb99c71b30c4016",
+  "size": 98816
+ },
+ "bin/tool/Win/magiskboot.exe": {
+  "sha256": "4019a9a9891e7ee88bbc1490c2c60e0f5ee1b72cd226073659e8c7b9c570b4d4",
+  "size": 924672
+ },
+ "bin/tool/Win/numcomp.exe": {
+  "sha256": "4981cd29c1fba69430e2d7f52692bc0b7c035e917594d71d9a336bd202437203",
+  "size": 184320
+ },
+ "bin/tool/Win/qcedlcmdhelper.exe": {
+  "sha256": "17e658bfc00215ed0f86ddb96ea0df388e242ef9e79125215db5d7b3e4c37675",
+  "size": 19456
+ },
+ "bin/tool/Win/qcedlxmlhelper.exe": {
+  "sha256": "5c1f5e1d4f773da1f3ea5903321aa20c46c44f2f94b6eed7aeb5e9afdf604a6e",
+  "size": 17920
+ },
+ "bin/tool/Win/resizecmdwindow.exe": {
+  "sha256": "25e3de28ec6767a00363ca80a813a84c346c937ed1fe4d8b0c7c0e3d0ff8dc29",
+  "size": 63488
+ },
+ "bin/tool/Win/scrcpy/AdbWinApi.dll": {
+  "sha256": "1ad523231de449af3ba0e8664d3af332f0c5cc4f09141691ca05e35368fa811a",
+  "size": 108320
+ },
+ "bin/tool/Win/scrcpy/AdbWinUsbApi.dll": {
+  "sha256": "51a61758a6f1f13dd36530199c0d65e227cd9d43765372b2942944cc3296ca2c",
+  "size": 73504
+ },
+ "bin/tool/Win/scrcpy/SDL2.dll": {
+  "sha256": "24e6c8a05dec0b569619bebfdf29fd00e2e7f57c8b3ab207c60d20c02453d525",
+  "size": 1902094
+ },
+ "bin/tool/Win/scrcpy/adb.exe": {
+  "sha256": "997324a38d89e3b282306bf25ccaa167c49a35850ac0ab4a169e7a15afa82fc8",
+  "size": 5848352
+ },
+ "bin/tool/Win/scrcpy/avcodec-61.dll": {
+  "sha256": "be1031d81678ebc1dcaf6553692e9815b64996357089db88234cdcea3aed2924",
+  "size": 2993678
+ },
+ "bin/tool/Win/scrcpy/avformat-61.dll": {
+  "sha256": "a524bd257f07fbe3cbf7598d5683654031df9df369908a413ea684f66e609e4a",
+  "size": 706062
+ },
+ "bin/tool/Win/scrcpy/avutil-59.dll": {
+  "sha256": "4ea9171f52885277300509433a229069b52193b76a0860909c0ef3e1affd396a",
+  "size": 943630
+ },
+ "bin/tool/Win/scrcpy/icon.png": {
+  "sha256": "8e8ca237898faa16014cdd118396af53405b423f3db0508c50cc3edce08eb313",
+  "size": 6530
+ },
+ "bin/tool/Win/scrcpy/libusb-1.0.dll": {
+  "sha256": "c7acfb7e268d35397252c27f98f48c28e071a94364151b6eea6e57318b29980d",
+  "size": 238166
+ },
+ "bin/tool/Win/scrcpy/open_a_terminal_here.bat": {
+  "sha256": "843758795a84d0d035a7d277ad29cc1ff1702048b4b61ae74b9e3439ae683423",
+  "size": 5
+ },
+ "bin/tool/Win/scrcpy/scrcpy-console.bat": {
+  "sha256": "b49a3eb642898269e7e690e80f3de17898f966f69e75f11abeb31eb7023b0ee5",
+  "size": 51
+ },
+ "bin/tool/Win/scrcpy/scrcpy-noconsole.vbs": {
+  "sha256": "3ccda94c161f18cef07c50d4d3c4913eb883d4b0fe3b939c35fae52784fb1d2b",
+  "size": 212
+ },
+ "bin/tool/Win/scrcpy/scrcpy-server": {
+  "sha256": "a23c5659f36c260f105c022d27bcb3eafffa26070e7baa9eda66d01377a1adba",
+  "size": 71200
+ },
+ "bin/tool/Win/scrcpy/scrcpy.exe": {
+  "sha256": "dd12d15738dfcc3a3e1c45c585ced8263b74fb776b5d932b2925028b3c674991",
+  "size": 706670
+ },
+ "bin/tool/Win/scrcpy/swresample-5.dll": {
+  "sha256": "e148cd97cfce95cc21211fe0174caed46a7c0abafe5867ae8b0dadff90af90b4",
+  "size": 129038
+ },
+ "bin/tool/Win/simg_dump.exe": {
+  "sha256": "f2f3705d4782632dad3280c1a4b1898cd98247c1a7114fc9b328a8aebef44c46",
+  "size": 14336
+ },
+ "bin/tool/Win/strtofile.exe": {
+  "sha256": "67a2e3eaccc330c2205303ab1b56eb5bcb5e5dcb15f3bc14d3603bea74e30656",
+  "size": 5632
+ },
+ "bin/tool/logo.txt": {
+  "sha256": "cf9778161b75931bcbf61eb10ea52ba1abb0c40f7bce477103375eaccd1ce6d4",
+  "size": 670
+ },
+ "bin/write.bat": {
+  "sha256": "b1feb753cb546337ed9ccea880f903e1bae916e8bf5f0c659ef812e775489a61",
+  "size": 32571
+ },
+ "bin/ztetoolbox.bat": {
+  "sha256": "26b3634a24072a3fd4320ef4578e885d7503c2d17994220315f6726471b39e37",
+  "size": 14488
+ },
+ "中兴家族工具箱.bat": {
+  "sha256": "b12cf0cde387d9e90268d283c78dea5be643ddb5d84a452564d3b32e72c6747a",
+  "size": 80475
+ },
+ "刷机驱动和运行库.txt": {
+  "sha256": "a1fc973972472c1ce85d4414975ffdb043a55b5625a42b17b6920b31af243c4e",
+  "size": 116
+ },
+ "反馈BUG，适配机型，聊天交流.txt": {
+  "sha256": "7dae0a365c088922f3478d354b2cdd292f2921a19716a171d53c01300b0423df",
+  "size": 202
+ },
+ "命令行.bat": {
+  "sha256": "f6c6a72ed64eda2cf799849c22b07265a698ef8df54c55021a46654ffae0baf9",
+  "size": 4384
+ },
+ "如何进入各个模式.txt": {
+  "sha256": "13105c4bcc127476101cba8c7fa99c33def4710cbaafcbb09c3f754a43cc22da",
+  "size": 2838
+ },
+ "打开备份文件夹.bat": {
+  "sha256": "740e4522d12f6cf839878c360aeb7af82c6862e05b9545e00ae24a63f678c6e6",
+  "size": 239
+ }
+}
